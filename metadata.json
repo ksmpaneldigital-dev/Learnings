@@ -1,0 +1,6 @@
+{
+  "name": "KIKSMA Learning",
+  "description": "Smart Education for Every Student — Bilingual Khmer and English educational platform with interactive lessons, video learning, quizzes, analytics, and Gemini AI Learning Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

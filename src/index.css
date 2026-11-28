@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --kiksma-blue: #1255E8;
+    --kiksma-dark-blue: #083B9A;
+    --kiksma-bg: #F4F7FF;
+    --kiksma-green: #20C66B;
+    --kiksma-yellow: #FFC928;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", "Noto Sans Khmer", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans Khmer", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.kiksma-header-gradient {
+  background: linear-gradient(135deg, #1255E8 0%, #083B9A 100%);
+}
+
+.kiksma-splash-rays {
+  background:
+    radial-gradient(circle at 50% 24%, rgba(255, 255, 255, 0.96) 0%, rgba(219, 234, 254, 0.85) 38%, rgba(147, 197, 253, 0.45) 70%, rgba(59, 130, 246, 0.25) 100%),
+    linear-gradient(180deg, #E8F1FF 0%, #FFFFFF 55%, #DBEAFE 100%);
+}
+
+.dark .kiksma-splash-rays {
+  background:
+    radial-gradient(circle at 50% 24%, rgba(30, 58, 138, 0.45) 0%, rgba(15, 23, 42, 0.96) 58%, #020617 100%),
+    linear-gradient(180deg, #0F172A 0%, #020617 100%);
+}
+
+.kiksma-card {
+  box-shadow: 0 4px 20px -2px rgba(18, 85, 232, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+}
+
+.dark .kiksma-card {
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
